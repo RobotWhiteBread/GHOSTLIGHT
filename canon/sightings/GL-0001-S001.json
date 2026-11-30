@@ -1,0 +1,21 @@
+{
+  "id": "GL-0001-S001",
+  "entity": "GL-0001",
+  "seed": "9065ff92b14f30ea",
+  "reported": "2026-11-30",
+  "voice": "letter",
+  "year": 1925,
+  "month": 11,
+  "day": 4,
+  "date": "November 4, 1925",
+  "witness": "Thomas Sayre",
+  "signs": [
+    "clock_stops"
+  ],
+  "details": {},
+  "new_detail": null,
+  "cites": null,
+  "form": 0,
+  "title": "Letter from Thomas Sayre to a brother in Ohio",
+  "text": "You will laugh at me, but I must tell someone. Out at the bottom road near the Sayre place, when the wind dropped at dusk, I heard a team and wagon go by close at hand and saw nothing. The clock stopped. Within the month there was a death in the neighborhood. Do not tell Mother."
+}
