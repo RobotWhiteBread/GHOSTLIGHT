@@ -1,0 +1,23 @@
+{
+  "id": "GL-0002-S003",
+  "entity": "GL-0002",
+  "seed": "d1507aaa2e93dadf",
+  "reported": "2026-12-07",
+  "voice": "oral_history",
+  "year": 1979,
+  "month": 1,
+  "day": 23,
+  "date": "January 23, 1979",
+  "witness": "Gunhild Tveit",
+  "signs": [
+    "lamp_leans"
+  ],
+  "details": {
+    "color": "the color of a dying ember"
+  },
+  "new_detail": null,
+  "cites": null,
+  "form": 1,
+  "title": "County historical society oral history",
+  "text": "Gunhild Tveit, recorded at the senior center. \"My dad wouldn't talk about it. But out at the lake shore on the Vermillion River, in the hour before a blizzard, I saw a lantern swinging across the field with no one carrying it, and the lamp flame leaned toward the door. The light was the color of a dying ember. Two head of stock were dead in the lot the next morning. \""
+}

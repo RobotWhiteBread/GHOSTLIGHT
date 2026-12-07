@@ -1,0 +1,56 @@
+{
+  "id": "GL-0004",
+  "created": "2026-12-07",
+  "seed": "daf6cd827b7bc84e",
+  "rules": "great-plains-1850-1930@1",
+  "traits": {
+    "kind": "light",
+    "region": "smoky_hill",
+    "era": "dry_years",
+    "community": "czech",
+    "origin": "rail_accident",
+    "manifestation": "lantern",
+    "disposition": "territorial",
+    "conditions": "windmill_stops",
+    "signs": [
+      "breath_shows",
+      "horses_balk",
+      "lamp_leans"
+    ],
+    "remedy": "three_kings"
+  },
+  "facts": {
+    "year": 1930,
+    "family": "Šimek",
+    "river": "Smoky Hill River",
+    "place": "the stage station near the Šimek place",
+    "place_short": "Šimek Place",
+    "dead": {
+      "name": "Antonín Sedláček",
+      "first": "Antonín",
+      "surname": "Sedláček",
+      "role": "a section hand",
+      "sex": "m"
+    },
+    "witness": {
+      "name": "Anna Šimek",
+      "first": "Anna",
+      "surname": "Šimek",
+      "role": "a home demonstration agent",
+      "sex": "f"
+    },
+    "light_src": "lantern",
+    "rig": "wagon",
+    "people": "the Bohemian settlers",
+    "term": "bludička"
+  },
+  "entry": {
+    "common_name": "Šimek's Lantern",
+    "local_name": "It is known to the Bohemian settlers as *bludička*, and by that name it is recorded here.",
+    "description": "A wisp of the Smoky Hill country of Kansas, manifesting as a lantern swinging at the height of a walking man, with no one carrying it. It is met with on the rare still nights when the mill stands idle. Breath shows in a warm room, horses balk and will not go on, and the lamp flame leans toward the door. It keeps its ground and drives off those who linger there.",
+    "first_account": "It is traced to 1930. A section hand named Antonín Sedláček was struck by a night train at the stage station near the Šimek place while walking the track home from the section house. Within the year a home demonstration agent named Anna Šimek reported the following: \"It was a lantern, plain as anything, at the height of a man's hand, and it swung the way a lantern swings in a walking hand.\"",
+    "precaution": "Chalk the initials of the Three Kings over the door at Epiphany, and renew them every year. Those who have neglected it have generally had cause to regret it.",
+    "prose_attempt": 0
+  },
+  "slug": "simek-s-lantern"
+}

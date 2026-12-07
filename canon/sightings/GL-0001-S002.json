@@ -1,0 +1,23 @@
+{
+  "id": "GL-0001-S002",
+  "entity": "GL-0001",
+  "seed": "c589c85c2a1f2e5e",
+  "reported": "2026-12-07",
+  "voice": "newspaper",
+  "year": 1931,
+  "month": 5,
+  "day": 11,
+  "date": "May 11, 1931",
+  "witness": "Samuel Whitcomb",
+  "signs": [
+    "clock_stops"
+  ],
+  "details": {
+    "direction": "from the river side"
+  },
+  "new_detail": "direction",
+  "cites": null,
+  "form": 2,
+  "title": "the Platte Valley Independent",
+  "text": "A CURIOUS STORY. The old tale of the bottom road near the Sayre place is going the rounds again. Samuel Whitcomb declares that, in the stillness after the wind went down, he heard a team and wagon go by close at hand and saw nothing, and that the clock stopped. The sound came from the river side. Within the month there was a death in the neighborhood."
+}
