@@ -1,0 +1,23 @@
+{
+  "id": "GL-0001-S003",
+  "entity": "GL-0001",
+  "seed": "7f09c4b31a4c6356",
+  "reported": "2026-12-14",
+  "voice": "newspaper",
+  "year": 1878,
+  "month": 8,
+  "day": 5,
+  "date": "August 5, 1878",
+  "witness": "Samuel Barlow",
+  "signs": [
+    "dust_teeth"
+  ],
+  "details": {
+    "direction": "from the river side"
+  },
+  "new_detail": null,
+  "cites": null,
+  "form": 0,
+  "title": "the Wood River Gazette",
+  "text": "ODD DOINGS AT SAYRE PLACE. Samuel Barlow, well known in this vicinity, reports that, in the stillness after the wind went down, he heard a team and wagon go by close at hand and saw nothing. There was dust in the teeth, says Samuel. The sound came from the river side. The storm came that same night, as the old people said it would. We give the account for what it is worth."
+}
