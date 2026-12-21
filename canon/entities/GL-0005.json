@@ -1,0 +1,56 @@
+{
+  "id": "GL-0005",
+  "created": "2026-12-21",
+  "seed": "b5619c4ec22b2ff7",
+  "rules": "great-plains-1850-1930@1",
+  "traits": {
+    "kind": "revenant",
+    "region": "high_plains",
+    "era": "hard_winters",
+    "community": "anglo",
+    "origin": "sod_collapse",
+    "manifestation": "lantern",
+    "disposition": "warning",
+    "conditions": "train_whistle",
+    "signs": [
+      "dogs_silent",
+      "larks_stop",
+      "wet_tracks"
+    ],
+    "remedy": "do_not_follow"
+  },
+  "facts": {
+    "year": 1889,
+    "family": "Barlow",
+    "river": "South Platte",
+    "place": "the line camp on the South Platte",
+    "place_short": "South Platte",
+    "dead": {
+      "name": "James Kimball",
+      "first": "James",
+      "surname": "Kimball",
+      "role": "a mail carrier",
+      "sex": "m"
+    },
+    "witness": {
+      "name": "Hattie Sayre",
+      "first": "Hattie",
+      "surname": "Sayre",
+      "role": "a homesteader",
+      "sex": "f"
+    },
+    "light_src": "lantern",
+    "rig": "buggy",
+    "people": "the Yankee families",
+    "term": "the haint"
+  },
+  "entry": {
+    "common_name": "The South Platte Light",
+    "local_name": "The local name, among the Yankee families, is *the haint*.",
+    "description": "Observers in the High Plains agree on its form: a light that swings as if carried, at the height of a man's hand, crossing open ground. They agree also on the occasion, which is when the late train sounds for the crossing, and on the signs, which are that the meadowlarks stop singing, wet footprints appear on dry boards, and the dogs go silent. It is taken as a warning. A death or a storm has followed close on most of its visits.",
+    "first_account": "A homesteader named Hattie Sayre gave the first account in 1889. \"It was a lantern, plain as anything, at the height of a man's hand, and it swung the way a lantern swings in a walking hand.\" By the common understanding of the district, a mail carrier named James Kimball was crushed when the sod roof of the Barlow house gave way under a week of spring rain.",
+    "precaution": "Recommended precaution: Do not follow it, however near it seems.",
+    "prose_attempt": 0
+  },
+  "slug": "the-south-platte-light"
+}
